@@ -1,6 +1,6 @@
 # Getting Started
 
-For the ETHBerlin hackathon, we are providing hosted graph nodes that you can deploy subgraphs to so that they are indexed. This means you will not need run your own [Graph node](https://github.com/graphprotocol/graph-node) unless you want to experiment with it locally.
+For the ETHBerlin hackathon, we are providing hosted graph nodes that you can deploy subgraphs to, so that their data is indexed. This means you will not need to run your own [Graph node](https://github.com/graphprotocol/graph-node) unless you want to experiment with it locally.
 
 To get started:
 
