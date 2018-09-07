@@ -4,7 +4,7 @@ For the ETHBerlin hackathon, we are providing hosted graph nodes that you can de
 
 To get started:
 
-1. Decide what you want to name your subgraph (e.g. `my-subgraph`) and request an API key for this name from us via our `#hackathon` channel on our [Discord](https://discord.gg/vtvv7FP).
+1. Decide what you want to name your subgraph (e.g. `my-subgraph`) and request an API key for this name from us via the `#hackathon` channel on our [Discord](https://discord.gg/vtvv7FP).
 2. Create a subgraph by following the [Getting Started guide](https://github.com/graphprotocol/graph-node/blob/master/docs/getting-started.md). You can use the [Decentraland subgraph](https://github.com/graphprotocol/decentraland-subgraph) as an example.
 3. Use the [Graph CLI](https://github.com/graphprotocol/graph-cli) (e.g. via scripts in `package.json`) to deploy your subgraph to one of the hosted nodes. The following command builds and deploys the subgraph continuously as you are making changes to it:
    ```sh
