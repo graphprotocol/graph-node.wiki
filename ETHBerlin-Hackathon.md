@@ -11,8 +11,18 @@ To get started:
    graph deploy \
        --watch \
        --verbosity debug \
-       --ipfs $GRAPH_NODE_IPFS:8030 \
-       --node $GRAPH_NODE_RPC:8020 \
+       --node $GRAPH_NODE_MANAGEMENT \
+       --ipfs $GRAPH_NODE_IPFS \
+       --name my-subgraph \
+       --api-key $GRAPH_NODE_API_KEY
+   ```
+   E.g. to deploy to hackathon-node-01, use the following command:
+   ```sh
+   graph deploy \
+       --watch \
+       --verbosity debug \
+       --node http://35.242.224.197:8020/ \
+       --ipfs /ip4/35.242.224.197/tcp/8030 \
        --name my-subgraph \
        --api-key $GRAPH_NODE_API_KEY
    ```
@@ -23,22 +33,22 @@ To get started:
 
 ## Available hackathon nodes
 
-* 35.242.224.197
+* hackathon-node-01: 35.242.224.197
   - http://35.242.224.197/ - GraphQL over HTTP + GraphiQL
   - ws://35.242.224.197:8001/ - GraphQL over WebSocket
   - http://35.242.224.197:8020/ - Graph Node management API
   - `/ip4/35.242.224.197/tcp/8030` - IPFS node
-* 35.198.181.248
+* hackathon-node-02: 35.198.181.248
   - http://35.198.181.248/ - GraphQL over HTTP + GraphiQL
   - ws://35.198.181.248:8001/ - GraphQL over WebSocket
   - http://35.198.181.248:8020/ - Graph Node management API
   - `/ip4/35.198.181.248/tcp/8030` - IPFS node
-* 35.198.160.154
+* hackathon-node-03: 35.198.160.154
   - http://35.198.160.154/ - GraphQL over HTTP + GraphiQL
   - ws://35.198.160.154:8001/ - GraphQL over WebSocket
   - http://35.198.160.154:8020/ - Graph Node management API
   - `/ip4/35.198.160.154/tcp/8030` - IPFS node
-* 35.198.138.48
+* hackathon-node-04: 35.198.138.48
   - http://35.198.138.48/ - GraphQL over HTTP + GraphiQL
   - ws://35.198.138.48:8001/ - GraphQL over WebSocket
   - http://35.198.138.48:8020/ - Graph Node management API
