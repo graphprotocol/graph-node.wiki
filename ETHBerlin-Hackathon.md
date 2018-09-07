@@ -16,7 +16,7 @@ To get started:
        --name my-subgraph \
        --api-key $GRAPH_NODE_API_KEY
    ```
-   E.g. to deploy to hackathon-node-01, use the following command:
+   E.g. to deploy to hackathon-node-01 (35.242.224.197), use the following command:
    ```sh
    graph deploy \
        --watch \
