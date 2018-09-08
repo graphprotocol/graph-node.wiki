@@ -13,7 +13,7 @@ To get started:
        --verbosity debug \
        --node $GRAPH_NODE_MANAGEMENT \
        --ipfs $GRAPH_NODE_IPFS \
-       --name my-subgraph \
+       --subgraph-name my-subgraph \
        --api-key $GRAPH_NODE_API_KEY
    ```
    E.g. to deploy to hackathon-node-01 (35.242.224.197), use the following command:
