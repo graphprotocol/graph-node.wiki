@@ -23,7 +23,7 @@ To get started:
        --verbosity debug \
        --node http://35.242.224.197:8020/ \
        --ipfs /ip4/35.242.224.197/tcp/8030 \
-       --name my-subgraph \
+       --subgraph-name my-subgraph \
        --api-key $GRAPH_NODE_API_KEY
    ```
 4. It may take a while to reindex after a (re)deploying. Feel free to poke us about the status of that in `#hackathon` 😉.
