@@ -53,3 +53,8 @@ To get started:
   - ws://35.198.138.48:8001/ - GraphQL over WebSocket
   - http://35.198.138.48:8020/ - Graph Node management API
   - `/ip4/35.198.138.48/tcp/8030` - IPFS node
+* hackathon-node-05-rinkeby:
+  - http://35.242.254.171/ - GraphQL over HTTP + GraphiQL
+  - ws://35.242.254.171:8001/ - GraphQL over WebSocket
+  - http://35.242.254.171:8020/ - Graph Node management API
+  - `/ip4/35.242.254.171/tcp/8030` - IPFS node
