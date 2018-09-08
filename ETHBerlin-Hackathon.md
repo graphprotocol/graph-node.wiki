@@ -15,6 +15,7 @@ To get started:
        --ipfs $GRAPH_NODE_IPFS \
        --subgraph-name my-subgraph \
        --api-key $GRAPH_NODE_API_KEY
+       subgraph.yaml
    ```
    E.g. to deploy to hackathon-node-01 (35.242.224.197), use the following command:
    ```sh
@@ -24,7 +25,8 @@ To get started:
        --node http://35.242.224.197:8020/ \
        --ipfs /ip4/35.242.224.197/tcp/8030 \
        --subgraph-name my-subgraph \
-       --api-key $GRAPH_NODE_API_KEY
+       --api-key $GRAPH_NODE_API_KEY \
+       subgraph.yaml
    ```
 4. It may take a while to reindex after a (re)deploying. Feel free to poke us about the status of that in `#hackathon` 😉.
 5. Use the subgraph via its GraphQL API. The following URLs are provided for this:
