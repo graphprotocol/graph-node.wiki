@@ -8,24 +8,26 @@ To get started:
 2. Create a subgraph by following the [Getting Started guide](https://github.com/graphprotocol/graph-node/blob/master/docs/getting-started.md). You can use the [Decentraland subgraph](https://github.com/graphprotocol/decentraland-subgraph) as an example.
 3. Use the [Graph CLI](https://github.com/graphprotocol/graph-cli) (e.g. via scripts in `package.json`) to deploy your subgraph to one of the hosted nodes. The following command builds and deploys the subgraph continuously as you are making changes to it:
    ```sh
-   graph deploy \
+   graph \
        --watch \
        --verbosity debug \
        --node $GRAPH_NODE_MANAGEMENT \
        --ipfs $GRAPH_NODE_IPFS \
        --subgraph-name my-subgraph \
-       --api-key $GRAPH_NODE_API_KEY
+       --api-key $GRAPH_NODE_API_KEY \
+       deploy \
        subgraph.yaml
    ```
    E.g. to deploy to hackathon-node-01 (35.242.224.197), use the following command:
    ```sh
-   graph deploy \
+   graph \
        --watch \
        --verbosity debug \
        --node http://35.242.224.197:8020/ \
        --ipfs /ip4/35.242.224.197/tcp/8030 \
        --subgraph-name my-subgraph \
        --api-key $GRAPH_NODE_API_KEY \
+       deploy \
        subgraph.yaml
    ```
 4. It may take a while to reindex after a (re)deploying. Feel free to poke us about the status of that in `#hackathon` 😉.
