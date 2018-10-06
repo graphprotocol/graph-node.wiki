@@ -23,3 +23,33 @@ $ parity --config dev --unsafe-expose --jsonrpc-cors="all" --unlock [account1],[
 $ parity --config dev --unsafe-expose --jsonrpc-cors="all" --unlock account1,account2,account3 --password ~/Desktop/password.txt --jsonrpc-port 7545
 ```
 #### 4. Edit the truffle.js file, inside of the parity configuration object, and add { from: ‘account1’ } → the ‘account’ one is one of the accounts you unlocked - and you need to have enough Ether on that account to deploy the contract. It should look like this:
+```
+parity: 
+  {
+      host: '127.0.0.1',
+      port: 8545,
+      network_id: '*',
+      gas: 6000000,
+      from: '0xd49c572ab93dcc58627a70420763de4bdb74d6e8'
+    }
+```
+#### 5. Open another tab and compile your contracts:
+```
+$ truffle compile
+```
+### ADD SOME ETHER - there are 2 ways to do this
+#### 6.1. Open the MetaMask extension, and import the parity accounts so we can add some Ether. 
+* Use import JSON file instead of private key
+* When it opens the finder window, go to: Home → Library → Application Support → io.parity.ethereum → keys → Development Chain and there is the keychain file in the format UTC--2018-10-04T03-29-29Z-asdfasdfasdfasdfasd…. Select that file
+* Repeat the above until you imported all the accounts that you created
+* From the default parity account in MetaMask (0x00a329c0648769A73afAc7F9381E08FB43dBEA72) send some Ether to the accounts you just imported
+#### 6.2 Through CLI
+* Add this flag when starting parity: `--jsonrpc-apis="eth,net,web3,personal"`
+* Access truffle console by running: 
+```$ truffle console --network parity```
+and run the following command to unlock the Parity default account: 
+`> web3.eth.personal.unlockAccount('0x00a329c0648769A73afAc7F9381E08FB43dBEA72', '')`
+After that transfer the money from the unlocked default account, to one of the accounts you created in the first step by running: `> web3.eth.sendTransaction({from: '0x00a329c0648769A73afAc7F9381E08FB43dBEA72', to:'0x115175A43a06Ca83aE31beDD780b1DE53F46550A', value: 100000000000000000000000})`
+* NOTE: If you are unable to run those commands, try  
+`> web3.personal.unlockAccount('0x00a329c0648769A73afAc7F9381E08FB43dBEA72', '')`
+
