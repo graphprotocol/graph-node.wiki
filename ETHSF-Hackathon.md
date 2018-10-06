@@ -29,4 +29,4 @@ To get started:
    2. `$GRAPH_NODE/your-subgraph-name/graphql` - GraphQL HTTP endpoint
    2. `$GRAPH_NODE:8001/your-subgraph-name` - GraphQL over WebSocket subscription endpoint
 
-Join our Discord https://discordapp.com/invite/vtvv7FP
+If you have any questions - ping us on Discord at https://discordapp.com/invite/vtvv7FP
