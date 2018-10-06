@@ -2,5 +2,5 @@ Below you will find useful resources for using The Graph.
 
 # Events
 
-* [ETHBerlin Hackathon](events/ETHBerlin)
-* [ETHSF Hackathon](events/ETHSF)
+* [ETHBerlin Hackathon](https://github.com/graphprotocol/graph-node/wiki/ETHBerlin-Hackathon)
+* [ETHSF Hackathon](https://github.com/graphprotocol/graph-node/wiki/ETHSF-Hackathon)
