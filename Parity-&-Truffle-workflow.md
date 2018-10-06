@@ -52,4 +52,25 @@ and run the following command to unlock the Parity default account:
 After that transfer the money from the unlocked default account, to one of the accounts you created in the first step by running: `> web3.eth.sendTransaction({from: '0x00a329c0648769A73afAc7F9381E08FB43dBEA72', to:'0x115175A43a06Ca83aE31beDD780b1DE53F46550A', value: 100000000000000000000000})`
 * NOTE: If you are unable to run those commands, try  
 `> web3.personal.unlockAccount('0x00a329c0648769A73afAc7F9381E08FB43dBEA72', '')`
+#### 7.  Run migrations to deploy the contracts:
+`$ truffle migrate --network parity`
 
+Now all contracts are deployed to parity dev chain, and we can run the subgraph. Before that, don’t forget to:
+→ Copy the contract address that shows in your terminal after you ran truffle migrations (for a particular contract), and paste it into the subgraph.yaml file under { source: address: } for that contract. For example:
+```
+source:
+    address: "0xF0909E9C610dC497260eB0729D181275251B467b"
+    abi: Auction
+```
+#### 9. Open up a terminal tab and access your subgraph. Run:
+```
+$ yarn deploy
+```
+#### 10. Open up another terminal tab and access the graph-node. Run:
+```
+$ cargo run -p graph-node --release -- \                                                                        
+  --postgres-url postgresql://[ADMIN]@localhost:5432/bitsausage-subgraph \
+  --ethereum-rpc parity:http://127.0.0.1:8545 \
+  --ipfs 127.0.0.1:5001
+```
+* NOTE: Don’t forget to start IPFS in a separate tab (`$ ipfs daemon`)
