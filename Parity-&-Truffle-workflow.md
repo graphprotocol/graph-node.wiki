@@ -64,6 +64,7 @@ source:
 ```
 #### 9. Open up a terminal tab and access your subgraph. Run:
 ```
+$ yarn codegen
 $ yarn deploy
 ```
 #### 10. Open up another terminal tab and access the graph-node. Run:
