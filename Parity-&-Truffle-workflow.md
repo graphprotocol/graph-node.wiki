@@ -69,7 +69,7 @@ $ yarn deploy
 #### 10. Open up another terminal tab and access the graph-node. Run:
 ```
 $ cargo run -p graph-node --release -- \                                                                        
-  --postgres-url postgresql://[ADMIN]@localhost:5432/bitsausage-subgraph \
+  --postgres-url postgresql://[ADMIN]@localhost:5432/subgraph-name \
   --ethereum-rpc parity:http://127.0.0.1:8545 \
   --ipfs 127.0.0.1:5001
 ```
