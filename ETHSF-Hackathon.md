@@ -3,7 +3,7 @@
 For the ETHSanFrancisco hackathon there are a few ways in which you can use the Graph Node. 
 
 ## Run your own Graph Node
-To run your own [Graph Node](https://github.com/graphprotocol/graph-node) locally, please follow the instructions in [Getting Started](https://github.com/graphprotocol/graph-node/blob/master/docs/getting-started.md). There are a few different tools you can use together with The Graph, such as Parity and Infura. We’ve provided a preconfigured Docker image that you’ll need to pass a few environment variables to for connecting to IPFS/Postgres and Infura. 
+To run your own [Graph Node](https://github.com/graphprotocol/graph-node) locally, please follow the instructions in [Getting Started](https://github.com/graphprotocol/graph-node/blob/master/docs/getting-started.md). There are a few different tools you can use together with The Graph, such as Parity and Infura. We’ve provided a preconfigured [Docker image](https://github.com/graphprotocol/graph-node-docker/tree/ethsf) that you’ll need to pass a few environment variables to for connecting to IPFS/Postgres and Infura. 
 
 ## Use hosted Graph Nodes
 We provided a few hosted graph nodes that you can deploy subgraphs to, so that their data is indexed. They let you connect to mainnet, Ropsten, Rinkeby, and Kovan.
