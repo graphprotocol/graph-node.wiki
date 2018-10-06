@@ -28,3 +28,5 @@ To get started:
    1. `$GRAPH_NODE/your-subgraph-name` - GraphiQL playground
    2. `$GRAPH_NODE/your-subgraph-name/graphql` - GraphQL HTTP endpoint
    2. `$GRAPH_NODE:8001/your-subgraph-name` - GraphQL over WebSocket subscription endpoint
+
+Join our Discord https://discordapp.com/invite/vtvv7FP
