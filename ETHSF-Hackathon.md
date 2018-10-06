@@ -25,6 +25,6 @@ To get started:
   ```
 4. It may take a while to reindex after a (re)deploying. Feel free to poke us about the status of that in #hackathon 😉.
 5. Use the subgraph via its GraphQL API. The following URLs are provided for this:
-   1. $GRAPH_NODE/your-subgraph-name - GraphiQL playground
-   2. $GRAPH_NODE/your-subgraph-name/graphql - GraphQL HTTP endpoint
-   2. $GRAPH_NODE:8001/your-subgraph-name - GraphQL over WebSocket subscription endpoint
+   1. `$GRAPH_NODE/your-subgraph-name` - GraphiQL playground
+   2. `$GRAPH_NODE/your-subgraph-name/graphql` - GraphQL HTTP endpoint
+   2. `$GRAPH_NODE:8001/your-subgraph-name` - GraphQL over WebSocket subscription endpoint
