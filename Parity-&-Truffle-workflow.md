@@ -62,16 +62,16 @@ source:
     address: "0xF0909E9C610dC497260eB0729D181275251B467b"
     abi: Auction
 ```
-#### 9. Open up a terminal tab and access your subgraph. Run:
-```
-$ yarn codegen
-$ yarn deploy
-```
-#### 10. Open up another terminal tab and access the graph-node. Run:
+#### 9. Open up another terminal tab and access the graph-node. Run:
 ```
 $ cargo run -p graph-node --release -- \                                                                        
   --postgres-url postgresql://[ADMIN]@localhost:5432/subgraph-name \
   --ethereum-rpc parity:http://127.0.0.1:8545 \
   --ipfs 127.0.0.1:5001
+```
+#### 10. Open up a terminal tab and access your subgraph. Run:
+```
+$ yarn codegen
+$ yarn deploy
 ```
 * NOTE: Don’t forget to start IPFS in a separate tab (`$ ipfs daemon`)
